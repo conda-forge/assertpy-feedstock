@@ -1,5 +1,5 @@
 {% set name = "assertpy" %}
-{% set version = "2.36.1" %}
+{% set version = "2.37.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/assertpy-{{ version }}.tar.gz
-  sha256: 43f384b02738c154e36cc16997373e33e27576dce4656e8bc8c13cba7a15761f
+  sha256: 49218701734b5d42dbf73d13191da3373b54cbb078a6826f13dc38928c0eca80
 
 build:
   noarch: python
